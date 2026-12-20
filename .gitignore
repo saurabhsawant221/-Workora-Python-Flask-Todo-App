@@ -1,0 +1,19 @@
+# The virtual environment: pip install -r requirements.txt brings it back
+.venv/
+venv/
+
+# Python's cache
+__pycache__/
+*.pyc
+
+# Your own tasks: the app makes a new database on its first start
+instance/
+*.db
+
+# Secrets: never put these on GitHub
+.env
+
+# Editor and system files
+.DS_Store
+Thumbs.db
+.vscode/
